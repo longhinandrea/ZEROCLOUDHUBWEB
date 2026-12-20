@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09111f">
+<meta name="description" content="ZeroCloudHub: suite di software Windows e Android 100% locale. StockHub Zero per l'inventario, Zero Label per la stampa etichette, GateHub Zero per gli accessi.">
+<title>ZeroCloudHub — Zero Cloud. 100% Locale.</title>
+<link rel="icon" href="assets/icon-zerocloudhub.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/stile.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="ZeroCloudHub home">
+      <img src="assets/icon-zerocloudhub.svg" alt="Logo ZeroCloudHub">
+      <span>ZeroCloudHub<small>Zero Cloud · 100% Locale</small></span>
+    </a>
+    <nav class="navlinks" id="navlinks" aria-label="Navigazione principale">
+      <a href="#suite">La Suite</a>
+      <a href="stockhub-zero.html">StockHub Zero</a>
+      <a href="zero-label.html">Zero Label</a>
+      <a href="gatehub-zero.html">GateHub Zero</a>
+      <a href="#faq">FAQ</a>
+      <a href="en.html" lang="en">English</a>
+      <a class="snapost-pill" href="https://www.snapost.it" target="_blank" rel="noopener">Snapost ↗</a>
+    </nav>
+    <a class="nav-cta" href="#download">Scarica per Windows ↓</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="eyebrow">Ecosistema software locale</div>
+      <h1>Zero Cloud.<br><span>100% Locale.</span></h1>
+      <p class="hero-copy">Software aziendale Windows e Android che gira interamente nella tua rete Wi-Fi. Nessun server esterno, nessun abbonamento cloud obbligatorio: i dati restano sul tuo PC.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#suite">Scopri le app ↓</a>
+        <a class="btn ghost" href="#architettura">Come funziona</a>
+      </div>
+      <div class="hero-notes">
+        <div class="hero-note"><span class="check">✓</span><span><strong>Server Kestrel integrato:</strong> il PC fa da Hub centrale sulla tua LAN.</span></div>
+        <div class="hero-note"><span class="check">✓</span><span><strong>Abbinamento QR in 5 secondi:</strong> colleghi gli smartphone senza configurazioni complesse.</span></div>
+        <div class="hero-note"><span class="check">✓</span><span><strong>Zero costi ricorrenti sul cloud:</strong> database SQLite locale veloce, esportabile in Excel.</span></div>
+      </div>
+    </div>
+
+    <div class="hub-panel reveal" aria-label="Schema ecosistema ZeroCloudHub">
+      <div class="hub-panel-head">
+        <span class="hub-status"><span class="hub-dot"></span>Hub Locale Attivo (LAN)</span>
+        <span class="hub-ip">192.168.1.x:8095</span>
+      </div>
+      <div class="hub-nodes">
+        <a class="hub-node" href="stockhub-zero.html">
+          <img src="assets/icon-stockhub.png" alt="Icona StockHub Zero">
+          <div class="hub-node-info">
+            <strong>StockHub Zero</strong>
+            <span>Inventario multi-utente Windows + Android</span>
+          </div>
+          <span class="pill-tag pill-amber">Disponibile</span>
+        </a>
+        <a class="hub-node" href="zero-label.html">
+          <img src="assets/icon-zerolabel.png" alt="Icona Zero Label">
+          <div class="hub-node-info">
+            <strong>Zero Label</strong>
+            <span>Stampa rapida etichette barcode da scrivania</span>
+          </div>
+          <span class="pill-tag pill-cyan">Utility</span>
+        </a>
+        <a class="hub-node" href="gatehub-zero.html">
+          <img src="assets/icon-gatehub.png" alt="Icona GateHub Zero">
+          <div class="hub-node-info">
+            <strong>GateHub Zero</strong>
+            <span>Controllo accessi e timbrature in sede</span>
+          </div>
+          <span class="pill-tag pill-steel">In arrivo</span>
+        </a>
+      </div>
+      <div class="hub-footer-note">
+        <span>Database locale <strong>SQLite + Foto su disco</strong></span>
+        <span>Zero traffico esterno</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proof">
+  <div class="container proof-row">
+    <div class="proof-item"><span class="proof-icon">⚡</span><span><strong>Offline-first:</strong> lavori anche senza internet</span></div>
+    <div class="proof-item"><span class="proof-icon">▣</span><span><strong>Barcode &amp; Fotocamera:</strong> scansione istantanea</span></div>
+    <div class="proof-item"><span class="proof-icon">⇄</span><span><strong>Multi-dispositivo:</strong> più telefoni su un solo PC</span></div>
+    <div class="proof-item"><span class="proof-icon">⎙</span><span><strong>Excel &amp; Etichette:</strong> import/export immediato</span></div>
+  </div>
+</div>
+
+<section class="section" id="suite">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">La Suite ZeroCloudHub</div>
+      <h2>Applicazioni pensate per lavorare sul serio.</h2>
+      <p>Ogni software nasce da esigenze reali di magazzino e azienda, con un'interfaccia moderna e la solidità del lavoro in locale.</p>
+    </div>
+
+    <div class="suite-grid">
+      <article class="app-card amber reveal">
+        <div class="app-card-top">
+          <img class="app-card-icon" src="assets/icon-stockhub.png" alt="StockHub Zero">
+          <span class="pill-tag pill-amber">Windows + Android</span>
+        </div>
+        <h3>StockHub Zero</h3>
+        <div class="subtitle">Inventario &amp; Magazzino LAN</div>
+        <p>Importa l'anagrafica da Excel, abbina gli smartphone con un QR Code e conta in tempo reale con più operatori contemporaneamente.</p>
+        <ul class="app-bullets">
+          <li>1ª, 2ª e 3ª conta con controllo differenze</li>
+          <li>Foto allegate direttamente alle conte</li>
+          <li>Designer etichette Code128 (Rotolo e A4)</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn primary" href="stockhub-zero.html">Scopri StockHub Zero →</a>
+        </div>
+      </article>
+
+      <article class="app-card cyan reveal">
+        <div class="app-card-top">
+          <img class="app-card-icon" src="assets/icon-zerolabel.png" alt="Zero Label">
+          <span class="pill-tag pill-cyan">Windows Utility</span>
+        </div>
+        <h3>Zero Label</h3>
+        <div class="subtitle">Stampa Rapida Quotidiana</div>
+        <p>Terminale compatto da scrivania per stampare al volo etichette pacchi e scaffali leggendo codice o barcode con pistola USB.</p>
+        <ul class="app-bullets">
+          <li>Legge i template da StockHub Zero</li>
+          <li>DB condiviso o anagrafica Excel dedicata</li>
+          <li>Modalità "Sempre in primo piano" (📌)</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn cyan" href="zero-label.html">Scopri Zero Label →</a>
+        </div>
+      </article>
+
+      <article class="app-card steel reveal">
+        <div class="app-card-top">
+          <img class="app-card-icon" src="assets/icon-gatehub.png" alt="GateHub Zero">
+          <span class="pill-tag pill-steel">In Sviluppo</span>
+        </div>
+        <h3>GateHub Zero</h3>
+        <div class="subtitle">Controllo Accessi &amp; Presenze</div>
+        <p>La stessa filosofia Kestrel applicata a ingressi e presenze: i dipendenti si accreditano dal proprio smartphone sulla rete aziendale.</p>
+        <ul class="app-bullets">
+          <li>PC reception/server sempre in ascolto</li>
+          <li>Nessun hardware proprietario costoso</li>
+          <li>Registro locale esportabile</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn secondary" href="gatehub-zero.html">Vedi anteprima →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="arch-band" id="architettura">
+  <div class="container arch-grid">
+    <div class="reveal">
+      <div class="eyebrow">Perché Zero Cloud</div>
+      <h2>I tuoi dati non escono mai dall'azienda.</h2>
+      <p>Con ZeroCloudHub il tuo PC Windows ospita un micro-server web (Kestrel) ad alte prestazioni. Gli smartphone dialogano direttamente via Wi-Fi locale: velocità istantanea, zero latenza, nessuna dipendenza da internet.</p>
+      <ul class="arch-list">
+        <li>Nessun canone mensile per server o spazio cloud</li>
+        <li>Funziona anche in capannoni con connessione internet assente</li>
+        <li>Database SQLite locale sotto il tuo completo controllo</li>
+        <li>Backup immediato: basta copiare la cartella dati o esportare in Excel</li>
+      </ul>
+    </div>
+    <div class="arch-box reveal">
+      <h3>Avvio operativo in 3 passaggi</h3>
+      <div class="flow-steps">
+        <div class="flow-step"><span class="flow-num">1</span><div><strong>Installa l'Hub su Windows</strong><br><span style="color:#94a3b8;font-size:13px">Importa il tuo file Excel e avvia il server locale.</span></div></div>
+        <div class="flow-step"><span class="flow-num">2</span><div><strong>Inquadra il QR Code</strong><br><span style="color:#94a3b8;font-size:13px">L'app Android si configura da sola con IP, porta e PIN.</span></div></div>
+        <div class="flow-step"><span class="flow-num">3</span><div><strong>Lavora in tempo reale</strong><br><span style="color:#94a3b8;font-size:13px">Ogni conta, nota o foto arriva subito sulla griglia del PC.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="snapost-band">
+  <div class="container">
+    <div class="snapost-box reveal">
+      <div>
+        <div class="eyebrow">Dalla stessa idea Kestrel</div>
+        <h3>Cerchi un sistema per smistare foto e documenti dal telefono al PC?</h3>
+        <p>Scopri <strong>Snapost</strong> e <strong>SnapostPRO</strong> su <a href="https://www.snapost.it" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">snapost.it</a>: scatta dal telefono, assegna un tag o una commessa e ritrova tutto già ordinato nelle cartelle del PC o del NAS.</p>
+      </div>
+      <a class="btn dark" href="https://www.snapost.it" target="_blank" rel="noopener">Visita snapost.it ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="download">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Download</div>
+      <h2>Inizia subito con StockHub Zero.</h2>
+      <p>Scarica il pacchetto Windows e installa l'app compagna sul tuo smartphone Android.</p>
+    </div>
+    <div class="download-grid">
+      <article class="download-card highlight reveal">
+        <span class="pill-tag pill-amber">Windows 10 / 11 (x64)</span>
+        <h3>StockHub Zero + Zero Label</h3>
+        <p>Include l'Hub gestionale per inventario, il designer di etichette termiche/A4 e l'utility desktop Zero Label.</p>
+        <a class="btn primary" href="download/StockHubZero_Setup.exe" download>Scarica Setup Windows ↓</a>
+        <small>Inserisci il file <code>StockHubZero_Setup.exe</code> nella cartella <code>download/</code> quando pubblichi la release.</small>
+        <a class="more-link" href="stockhub-zero.html">Scheda completa StockHub Zero →</a>
+      </article>
+      <article class="download-card reveal">
+        <span class="pill-tag pill-cyan">Android 8.0+</span>
+        <h3>StockHub Zero Mobile</h3>
+        <p>Scansione barcode con fotocamera, conteggio rapido, note, foto allegate e coda offline automatica.</p>
+        <a class="btn cyan" href="stockhub-zero.html#android">Vai all'app Android →</a>
+        <small>Disponibile a breve su Google Play Store. Richiede StockHub Zero su PC Windows nella stessa rete Wi-Fi.</small>
+        <a class="more-link" href="zero-label.html">Scopri anche Zero Label →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Domande Frequenti</div>
+      <h2>Tutto quello che c'è da sapere.</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal">
+        <summary>Serve una connessione internet per usare ZeroCloudHub?</summary>
+        <p>No. È sufficiente una rete Wi-Fi locale (anche senza accesso a internet) che colleghi il PC Windows e gli smartphone Android.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Dove vengono salvati i dati dell'inventario e le foto?</summary>
+        <p>Interamente sul tuo PC Windows, in un database SQLite locale e nella cartella dedicata alle foto. Nessun dato transita su server esterni.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Posso usare Zero Label senza aprire tutto l'inventario?</summary>
+        <p>Sì. Zero Label può essere avviato sia dall'interno di StockHub Zero sia direttamente dal menu Start come utility leggera da scrivania, mantenendo sempre disponibili i tuoi modelli di etichetta.</p>
+      </details>
+      <details class="faq-item reveal">
+        <summary>Quanti smartphone posso collegare contemporaneamente?</summary>
+        <p>Puoi abbinare più operatori allo stesso PC: ogni dispositivo si identifica con il proprio nome operatore e invia le conte in tempo reale.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta" id="contatti">
+  <div class="container">
+    <div class="final-box reveal">
+      <div class="eyebrow">Contatti</div>
+      <h2>Hai domande o vuoi provare la suite?</h2>
+      <p>Scrivici per informazioni commerciali, supporto tecnico o segnalazioni. Puoi usare il modulo qui sotto oppure scrivere a <a href="mailto:info@zerocloudhub.it" style="color:var(--blue);font-weight:700">info@zerocloudhub.it</a>.</p>
+      <form class="contact-form" action="https://formspree.io/f/SOSTITUISCI_ID" method="POST">
+        <input type="text" name="nome" placeholder="Il tuo nome" required autocomplete="name">
+        <input type="email" name="email" placeholder="La tua email" required autocomplete="email">
+        <textarea name="messaggio" rows="4" placeholder="Come possiamo aiutarti?" required></textarea>
+        <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn dark" type="submit">Invia messaggio →</button>
+      </form>
+      <p class="form-note">Nessuna newsletter: usiamo i tuoi dati solo per risponderti.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <img src="assets/icon-zerocloudhub.svg" alt="ZeroCloudHub">
+          <span>ZeroCloudHub</span>
+        </a>
+        <p>Zero Cloud. 100% Locale.<br>Software Windows &amp; Android per magazzino, etichettatura e controllo accessi in rete locale.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Prodotti</strong>
+          <a href="stockhub-zero.html">StockHub Zero</a>
+          <a href="zero-label.html">Zero Label</a>
+          <a href="gatehub-zero.html">GateHub Zero</a>
+        </div>
+        <div class="footer-col">
+          <strong>Ecosistema</strong>
+          <a href="https://www.snapost.it" target="_blank" rel="noopener">Snapost ↗</a>
+          <a href="https://www.snapost.it/pro/index.html" target="_blank" rel="noopener">SnapostPRO ↗</a>
+          <a href="#download">Download</a>
+        </div>
+        <div class="footer-col">
+          <strong>Informazioni</strong>
+          <a href="#faq">FAQ</a>
+          <a href="#contatti">Contatti</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="en.html" lang="en">English</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ZeroCloudHub · Software by L.A. VE</span>
+      <span>Zero Cloud. 100% Locale.</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/sito.js"></script>
+</body>
+</html>
