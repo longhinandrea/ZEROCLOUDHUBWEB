@@ -75,3 +75,4 @@ if (/Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent)) {
     a.replaceWith(note);
   });
 }
+

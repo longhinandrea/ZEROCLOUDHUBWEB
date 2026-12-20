@@ -24,3 +24,4 @@ Il sito è 100% statico (HTML + CSS + JS) e pronto per essere pubblicato gratis 
 - **Installer Windows**: metti il file `StockHubZero_Setup.exe` dentro la cartella `download/`.
 - **Modulo contatti**: crea un form gratuito su [formspree.io](https://formspree.io) e sostituisci `SOSTITUISCI_ID` in `index.html` e `en.html`.
 - **Screenshot reali**: nelle pagine `stockhub-zero.html` e `zero-label.html` trovi i segnaposto con il nome file suggerito in `assets/`.
+
