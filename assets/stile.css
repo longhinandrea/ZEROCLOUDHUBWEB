@@ -146,11 +146,23 @@ img{max-width:100%;display:block}
 .flow-step{display:flex;align-items:center;gap:14px;padding:13px 15px;border-radius:14px;background:rgba(9,17,31,.55);border:1px solid rgba(148,163,184,.18);font-size:14px}
 .flow-num{width:30px;height:30px;border-radius:10px;background:rgba(56,189,248,.18);color:#38bdf8;display:grid;place-items:center;font-weight:800;flex:none}
 
-/* ---- Cross-promo Snapost ---- */
-.snapost-band{padding:64px 0;background:linear-gradient(125deg,#edf4ff,#f8fbff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.snapost-box{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:#fff;border:1px solid #c7daf5;border-radius:24px;padding:30px 34px;box-shadow:0 18px 44px rgba(15,23,42,.06)}
-.snapost-box h3{margin:6px 0 8px;font-size:24px;letter-spacing:-.03em}
-.snapost-box p{margin:0;color:var(--muted);max-width:620px;font-size:15px}
+/* ---- Cross-promo Famiglia Snapost ---- */
+.snapost-band{padding:80px 0;background:linear-gradient(125deg,#edf4ff,#f8fbff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.family-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.family-card{background:#fff;border:1px solid #cbdcf5;border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.family-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#60a5fa}
+.family-card.pro{border-color:#fcd34d;background:linear-gradient(155deg,#fff,#fffbeb)}
+.family-card.pro:hover{border-color:#f59e0b}
+.family-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}
+.family-title{display:flex;align-items:center;gap:14px}
+.family-icon{width:54px;height:54px;border-radius:14px;object-fit:contain;background:#f8fafc;border:1px solid var(--line);padding:5px}
+.family-card.pro .family-icon{background:#0f172a;border-color:#334155}
+.family-card h3{margin:0;font-size:22px;letter-spacing:-.02em}
+.family-sub{font-size:12.5px;font-weight:700;color:var(--blue)}
+.family-card.pro .family-sub{color:var(--amber-deep)}
+.family-card p{font-size:14.5px;color:var(--muted);margin:0 0 20px}
+.family-card .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:960px){.family-grid{grid-template-columns:1fr}}
 
 /* ---- Download Grid ---- */
 .download-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
