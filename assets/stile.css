@@ -180,6 +180,7 @@ img{max-width:100%;display:block}
 .shot{border:1px solid var(--line);border-radius:18px;padding:12px;background:#fff;margin:0}
 .shot .ph{border-radius:12px;background:linear-gradient(145deg,#0f172a,#1e293b);border:1.5px dashed #475569;display:grid;place-items:center;color:#cbd5e1;font-size:13px;font-weight:700;text-align:center;padding:24px;aspect-ratio:16/10}
 .shot.phone .ph{aspect-ratio:9/16}
+.shot-stack{display:flex;flex-direction:column;gap:16px}
 .shot img{width:100%;border-radius:12px;display:block}
 .shot.phone img{max-height:420px;width:auto;margin:0 auto}
 .shot video{width:100%;border-radius:12px;display:block}
