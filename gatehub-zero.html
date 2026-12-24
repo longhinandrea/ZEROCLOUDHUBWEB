@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#09111f">
-<meta name="description" content="GateHub Zero: controllo accessi e presenze aziendali 100% locale su rete Wi-Fi, parte della suite ZeroCloudHub.">
-<title>GateHub Zero — Controllo Accessi Locale | ZeroCloudHub</title>
+<meta name="description" content="GateHub Zero: controllo accessi, presenze e ore su commessa/OP 100% locale su rete Wi-Fi. Kiosk Touchscreen Windows, Pannello Admin e App Android con appello emergenza.">
+<title>GateHub Zero — Presenze &amp; Controllo Accessi 100% Locale | ZeroCloudHub</title>
 <link rel="icon" href="assets/icon-gatehub.png">
-<link rel="stylesheet" href="assets/stile.css">
+<link rel="stylesheet" href="assets/stile.css?v=4">
 </head>
 <body>
 <header class="topbar">
@@ -23,7 +23,7 @@
       <a class="active" href="gatehub-zero.html">GateHub Zero</a>
       <a href="https://www.snapost.it" target="_blank" rel="noopener" class="snapost-pill">Snapost ↗</a>
     </nav>
-    <a class="nav-cta" href="index.html#contatti">Richiedi info</a>
+    <a class="nav-cta" href="download/GateHubZero_Setup_1.0.0.0.exe" download>Scarica ↓</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Apri menu" aria-expanded="false">☰</button>
   </div>
 </header>
@@ -32,13 +32,14 @@
 <section class="page-hero">
   <div class="container page-hero-grid">
     <div class="reveal">
-      <span class="app-badge">Prossimamente · Controllo Accessi LAN</span>
+      <span class="app-badge">Windows Kiosk + Admin + Android App</span>
       <h1>GateHub Zero</h1>
-      <p>La stessa filosofia Kestrel applicata al controllo accessi e alle presenze: i dipendenti o visitatori si accreditano dallo smartphone su un PC aziendale sempre attivo in sede.</p>
+      <p>Controllo accessi, presenze e rilevazione ore su commessa 100% locale su rete Wi-Fi: Kiosk touchscreen e badge USB sul PC in sede, gestione completa Admin, giustificazioni, appello di emergenza e app Android abbinata via QR Code.</p>
       <div class="hero-actions">
-        <a class="btn primary" href="index.html#contatti">Scrivici per anteprime →</a>
-        <a class="btn ghost" href="index.html#suite">Torna alla Suite</a>
+        <a class="btn primary" href="download/GateHubZero_Setup_1.0.0.0.exe" download>Scarica per Windows · v1.0.0.0 ↓</a>
+        <a class="btn ghost" href="#android">App Android</a>
       </div>
+      <p style="font-size:12.5px;color:#94a3b8;margin-top:14px;margin-bottom:0">App non ancora firmata: se Windows SmartScreen mostra un avviso, clicca <strong>Ulteriori informazioni</strong> → <strong>Esegui comunque</strong>.</p>
     </div>
     <div class="hero-icon-card reveal">
       <img src="assets/icon-gatehub.png" alt="Icona GateHub Zero">
@@ -49,27 +50,109 @@
 <section class="section">
   <div class="container">
     <div class="section-head reveal">
-      <div class="eyebrow">Concetto del prodotto</div>
-      <h2>Accreditamento semplice, zero cloud.</h2>
-      <p>Progettato per uffici, officine e magazzini che vogliono registrare ingressi e uscite senza centraline proprietarie o abbonamenti.</p>
+      <div class="eyebrow">Funzionalità Windows</div>
+      <h2>Kiosk touchscreen e console Admin in un'unica app.</h2>
+      <p>Progettata per officine, uffici e magazzini: zero centraline proprietarie, zero abbonamenti cloud, tutti i dati restano sul tuo PC.</p>
     </div>
     <div class="feature-grid">
       <article class="feature-card reveal">
-        <div class="feature-icon">🏢</div>
-        <h3>PC Reception sempre attivo</h3>
-        <p>L'app Windows riceve le timbrature via rete locale e aggiorna il registro presenze in tempo reale.</p>
+        <div class="feature-icon">🖥️</div>
+        <h3>Dashboard Kiosk Touchscreen</h3>
+        <p>Vista Kanban per reparti personalizzabili (colore, icona e larghezza), card ridimensionabili (Mini / Medium / Max), scorrimento fluido touch e tastiera a schermo automatica.</p>
       </article>
       <article class="feature-card reveal">
-        <div class="feature-icon">📱</div>
-        <h3>Accredito da Smartphone</h3>
-        <p>Abbinamento rapido con QR Code aziendale: ogni utente effettua ingresso/uscita dal proprio telefono collegato al Wi-Fi.</p>
+        <div class="feature-icon">🪪</div>
+        <h3>Touch, Badge USB &amp; Mobile</h3>
+        <p>Timbratura di ingresso, uscita e cambio attività in un tocco, con lettore badge USB (emulazione tastiera) o direttamente dallo smartphone abbinato. Note proposte anche in uscita.</p>
       </article>
       <article class="feature-card reveal">
-        <div class="feature-icon">📄</div>
-        <h3>Esportazione immediata</h3>
-        <p>Storico locale consultabile per reparto, giorno o dipendente ed esportabile in Excel.</p>
+        <div class="feature-icon">🗂️</div>
+        <h3>Commesse &amp; OP personalizzabili</h3>
+        <p>Traccia le sessioni su 2 livelli (es. Commessa / OP, rinominabili dalle Impostazioni), con causali, ore previste, note e avanzamento grafico in tempo reale.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">📅</div>
+        <h3>Anomalie &amp; Giustificazioni</h3>
+        <p>Segnalazione automatica degli ultimi 30 giorni (assenze e ore insufficienti sotto la tolleranza configurabile) con calendario interattivo: Mattina, Pomeriggio, Sera, Intera, Ferie, Malattia, Permesso, Fiera, Corso o Altro.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🛡️</div>
+        <h3>Controlli intelligenti &amp; Storico</h3>
+        <p>Verifica sovrapposizioni orarie (con adiacenze consentite), limite ore giornaliere configurabile, auto-chiusura retroattiva delle sessioni dimenticate, modifica completa Admin e backup giornaliero automatico SQLite.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3>Analisi ore &amp; Export Excel</h3>
+        <p>KPI sintetici, riepilogo ore per commessa, OP, operatore e causale con barre di avanzamento ed esportazione Excel multi-foglio (`.xlsx`) con un clic.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🚨</div>
+        <h3>Appello di Emergenza</h3>
+        <p>Pulsante rosso sempre visibile: elenco immediato dei presenti ordinato per cognome, spunta rapida con contatore, chiamata telefonica e stampa/PDF dell'elenco.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">📢</div>
+        <h3>Avvisi agli Operatori</h3>
+        <p>Pubblica comunicazioni aziendali con periodo di validità (es. ritiro moduli in segreteria): appaiono come avviso bloccante su Kiosk e al login su Android solo agli utenti selezionati.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🌍</div>
+        <h3>Italiano / Inglese &amp; Tema Chiaro/Scuro</h3>
+        <p>Interfaccia bilingue completa e tema Dark/Light sincronizzati sia su Windows che su Android, con avvio automatico e riduzione nella tray di sistema.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<section class="section alt" id="android">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">App Android Compagna</div>
+      <h2>Il telefono aziendale di ogni operatore.</h2>
+      <p>Abbinamento esclusivo tramite QR Code dall'area Admin (1 telefono = 1 operatore), accesso con PIN, timbrature anche offline con coda automatica e gestione emergenza in mobilità.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card reveal">
+        <div class="feature-icon">🔗</div>
+        <h3>Abbinamento QR sicuro</h3>
+        <p>Ogni smartphone viene associato al singolo operatore direttamente dal pannello Admin: nessuna configurazione manuale di IP o porte, con regola Firewall LAN creata dall'installer.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">⏱️</div>
+        <h3>Timbratura &amp; Coda Offline</h3>
+        <p>Entrata, uscita (con modifica note) e cambio Commessa/OP in un tocco. Se il Wi-Fi manca momentaneamente, le timbrature restano in coda SQLite e si sincronizzano automaticamente.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">✅</div>
+        <h3>Giustificazioni &amp; Stato richieste</h3>
+        <p>Invia giustificazioni orarie o giornaliere direttamente dal telefono e consulta le richieste degli ultimi 30 giorni con quelle in attesa sempre in evidenza in cima.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">📞</div>
+        <h3>Appello Emergenza in tasca</h3>
+        <p>Elenco live dei presenti ordinato per cognome, spunta di chi è al sicuro, chiamata diretta con un tap e SMS singolo o ai non spuntati con testo personalizzabile dalle Impostazioni PC.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🧭</div>
+        <h3>Guida iniziale &amp; Multi-lingua</h3>
+        <p>Schermata di benvenuto guidata alla prima apertura, tema chiaro/scuro e lingua Italiano/Inglese selezionabili direttamente dall'app.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-icon">🔒</div>
+        <h3>100% Locale, Zero Cloud</h3>
+        <p>Nessun server esterno, nessuna registrazione e nessun costo mensile. La app Android comunica unicamente con il server locale integrato nel PC Windows.</p>
+      </article>
+    </div>
+
+    <div class="section-head reveal" style="margin-top:56px">
+      <div class="eyebrow">Anteprima Dashboard</div>
+      <h2>Tutti i reparti a colpo d'occhio.</h2>
+      <p>Organizzazione a colonne per reparto con stato live degli operatori presenti, commessa/OP in corso, barra rapida degli operatori da entrare e icona di segnalazione anomalie.</p>
+    </div>
+    <figure class="shot reveal" style="max-width:1040px;margin:0 auto">
+      <img src="assets/shot-gatehub-main.png" alt="Dashboard Kiosk GateHub Zero su Windows con reparti e operatori presenti" loading="lazy">
+      <figcaption>Dashboard Kiosk Windows di GateHub Zero: colonne reparto colorate, scorrimento touch, presenti in tempo reale e barra operatori da entrare</figcaption>
+    </figure>
   </div>
 </section>
 </main>
@@ -85,4 +168,3 @@
 <script src="assets/sito.js"></script>
 </body>
 </html>
-
